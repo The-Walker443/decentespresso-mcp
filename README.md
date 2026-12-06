@@ -1,5 +1,15 @@
 # decentespresso-mcp
 
+> [!IMPORTANT]
+> **This project is discontinued.** Its successor is
+> **[decaid-mcp](https://github.com/The-Walker443/decaid-mcp)**: an MCP server
+> that runs as a plugin inside Decaid itself. No Docker, no separate server, no
+> second archive; it installs through Decaid's own plugin mechanism and works
+> with any skin. It carries over the diagnostics from here (same thresholds,
+> same numbers). Profile editing, recipes and the ntfy guards were not carried
+> over. This repository stays online for reference and receives no further
+> updates.
+
 **Your espresso archive, and someone to talk to about it.**
 
 Every shot your Decent DE1 pulls is already measured in fine detail — pressure,
